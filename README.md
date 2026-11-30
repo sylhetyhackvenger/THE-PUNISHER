@@ -5,7 +5,7 @@
 Defensive OSINT & Digital Forensics Toolkit for Authorized Investigators
 Forensic Teams · OSINT Analysts · Legal Professionals
 
-![Banner 1](assets/1.png)
+![Banner 1](assets/file_000000007218820bac451b7e91117e72.png)
 
 ### SCAMMER HUNTING & TESTING TOOLKIT
 
