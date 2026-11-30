@@ -1,24 +1,47 @@
-🛡️ THE-PUNISHER
+<div align="center">
+
+# ☠ THE PUNISHER
 
 Defensive OSINT & Digital Forensics Toolkit for Authorized Investigators
 Forensic Teams · OSINT Analysts · Legal Professionals
 
----
+### SCAMMER HUNTING & TESTING TOOLKIT
 
-<div align="center">
+<img src="https://img.shields.io/badge/THE--PUNISHER%20EDITION-111111?style=for-the-badge&logo=github&logoColor=white" alt="The Punisher">
+<img src="https://img.shields.io/badge/SECURITY-RESEARCH-B91C1C?style=for-the-badge" alt="Security Research">
+<img src="https://img.shields.io/badge/BUILD-ENGINEERED-374151?style=for-the-badge" alt="Build">
 
-```
-  ________  ________     ____  __  ___   ___________ __  ____________ 
- /_  __/ / / / ____/    / __ \/ / / / | / /  _/ ___// / / / ____/ __ \
-  / / / /_/ / __/______/ /_/ / / / /  |/ // / \__ \/ /_/ / __/ / /_/ /
- / / / __  / /__/_____/ ____/ /_/ / /|  // / ___/ / __  / /___/ _, _/ 
-/_/ /_/ /_/_____/    /_/    \____/_/ |_/___//____/_/ /_/_____/_/ |_|  
-```
+<br>
 
-https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python
-https://img.shields.io/badge/License-Authorized%20Use%20Only-red?style=for-the-badge
-https://img.shields.io/badge/Platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey?style=for-the-badge
-https://img.shields.io/badge/Forensics-Tamper%20Evident-green?style=for-the-badge
+<img src="https://img.shields.io/github/stars/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&logo=github&color=E5E7EB" alt="GitHub Stars">
+<img src="https://img.shields.io/github/forks/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&logo=github&color=991B1B" alt="GitHub Forks">
+<img src="https://img.shields.io/github/issues/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=DC2626" alt="GitHub Issues">
+
+<br>
+
+<img src="https://img.shields.io/github/last-commit/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=6B7280" alt="Last Commit">
+<img src="https://img.shields.io/github/repo-size/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=374151" alt="Repository Size">
+<img src="https://img.shields.io/github/languages/count/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=991B1B" alt="Languages">
+
+<br>
+
+<img src="https://img.shields.io/github/languages/top/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=E5E7EB" alt="Primary Language">
+<img src="https://img.shields.io/github/watchers/sylhetyhackvenger/THE-PUNISHER?style=for-the-badge&color=DC2626" alt="Watchers">
+
+<br><br>
+
+<strong>REPORTING • ENGINEERING • FRAUD & SCAMMER HUNTING • RESEARCH</strong>
+
+<p>
+Built for controlled security research, technical experimentation,
+and authorized testing environments.
+</p>
+
+<br>
+
+<sub>THE PUNISHER // SECURITY RESEARCH DIVISION</sub>
+
+</div>
 
 ⚠️ RESTRICTED TOOL — NOT FOR GENERAL PUBLIC USE ⚠️
 
