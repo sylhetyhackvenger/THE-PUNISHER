@@ -5,6 +5,8 @@
 Defensive OSINT & Digital Forensics Toolkit for Authorized Investigators
 Forensic Teams · OSINT Analysts · Legal Professionals
 
+![Banner 1](assets/1.png)
+
 ### SCAMMER HUNTING & TESTING TOOLKIT
 
 <img src="https://img.shields.io/badge/THE--PUNISHER%20EDITION-111111?style=for-the-badge&logo=github&logoColor=white" alt="The Punisher">
@@ -270,6 +272,8 @@ Prerequisites
 · dig command (optional — improves CNAME-chain discovery)
 
 Quick Install
+
+![Banner 2](assets/2.png)
 
 ```bash
 # Clone or download
