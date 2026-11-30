@@ -5,7 +5,7 @@
 Defensive OSINT & Digital Forensics Toolkit for Authorized Investigators
 Forensic Teams · OSINT Analysts · Legal Professionals
 
-![Banner 1](assets/file_000000007218820bac451b7e91117e72.png)
+![Banner 1](assets/file_00000000d13c820bb2b55e84f020da72.png)
 
 ### SCAMMER HUNTING & TESTING TOOLKIT
 
@@ -273,7 +273,7 @@ Prerequisites
 
 Quick Install
 
-![Banner 2](assets/2.png)
+![Banner 2](assets/file_000000007218820bac451b7e91117e72.png)
 
 ```bash
 # Clone or download
